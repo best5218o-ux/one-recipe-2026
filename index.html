@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE-레시피 — 원-윈도우 결합 레시피·MCP 시제품</title>
+<style>
+:root{--ink:#14213d;--sub:#51607a;--line:#d9dfe8;--bg:#f5f7fa;--card:#fff;--acc:#1f5eff;--warn:#b54708;--warnbg:#fff4e5;--ok:#067647;--okbg:#ecfdf3;--gray:#98a2b3}
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:22px 20px 18px}header .wrap{max-width:1080px;margin:0 auto}
+header h1{margin:0 0 4px;font-size:24px;letter-spacing:-.02em}header p{margin:0;color:#c7d2e6;font-size:14px}
+.ver{display:inline-block;background:#2b3b63;color:#dfe7f7;border-radius:999px;padding:2px 10px;font-size:12px;margin-top:8px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}nav .wrap{max-width:1080px;margin:0 auto;display:flex;gap:4px;overflow:auto}
+nav button{border:0;background:none;padding:12px 14px;font:inherit;font-size:14px;color:var(--sub);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--ink);border-bottom-color:var(--acc);font-weight:700}
+main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+h2{font-size:18px;margin:0 0 6px}h3{font-size:15px;margin:14px 0 6px}.muted{color:var(--sub);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.kpi{background:var(--bg);border-radius:10px;padding:12px}.kpi b{display:block;font-size:26px}.kpi span{font-size:13px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}th{background:#f0f3f8;font-weight:600}
+.pill{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;margin:1px 2px 1px 0;background:#eef2f8;color:#344054}
+.pill.noise{background:#fde7e7;color:#a11}.pill.data{background:var(--okbg);color:var(--ok)}.pill.pay{background:var(--warnbg);color:var(--warn)}
+.bar{display:flex;height:16px;border-radius:4px;overflow:hidden;min-width:140px}.bar i{display:block}.bar .n{background:#e5484d}.bar .d{background:#3e7bfa}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}input[type=text]{flex:1;min-width:240px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit}
+button.go{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
+button.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.warn{background:var(--warnbg);border-left:4px solid #f79009;padding:8px 10px;border-radius:6px;margin:6px 0;font-size:13px}
+.unit{display:inline-block;background:var(--ink);color:#fff;border-radius:8px;padding:4px 10px;font-weight:700}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:760px){.cols{grid-template-columns:1fr}th:nth-child(5),td:nth-child(5){display:none}}
+pre{background:#0f172a;color:#e2e8f0;border-radius:8px;padding:12px;overflow:auto;font-size:12.5px}
+.flow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px}.flow span{background:#eef2ff;border-radius:8px;padding:6px 10px}.flow em{color:var(--gray);font-style:normal}
+footer{max-width:1080px;margin:0 auto;padding:0 16px 30px;font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>ONE-레시피 — 질문 하나를 결합 가능한 데이터 설계도로</h1>
+<p>원-윈도우 카탈로그 메타데이터에서 결합키(공간·시간 단위)·접근 조건을 읽어 「데이터 결합 레시피」를 만들고, 같은 기능을 MCP로 열어 외부 AI 에이전트도 쓰게 하는 기능 시제품</p>
+<span class="ver">시제품 v1 · 2026-11-28 · 카탈로그 표본 32건(원-윈도우 화면에서 확인) · 실측 검색 10개 질의</span>
+</div></header>
+<nav><div class="wrap">
+<button data-t="s1" class="on">① 검색 실측</button><button data-t="s2">② 질문 → 레시피</button><button data-t="s3">③ 데이터 모드 검색</button><button data-t="s4">④ MCP 연결</button>
+</div></nav>
+<main>
+<section id="s1" class="on">
+<div class="card"><h2>원-윈도우 키워드 검색 실측 (2026-11-28)</h2>
+<p class="muted">원-윈도우 「키워드/문장 검색」 화면에 낱말 하나를 넣었을 때 첫 화면에 보이는 데이터셋 5건·데이터 서비스 5건을 그대로 기록했습니다(정확도순 기본값, 10개 질의 × 10칸 = 100칸).</p>
+<div class="kpis" id="kpis"></div>
+<table id="audit"><thead><tr><th>검색어</th><th>데이터셋 1위</th><th>비데이터 비율(10칸 중)</th><th>구성</th><th>데이터 서비스 상위 5</th></tr></thead><tbody></tbody></table>
+<p class="muted" style="margin-top:8px"><span class="pill noise">자료</span> 공공누리 한국어 학습용 낱말 파일(mp3·jpg 등)·KMDB 영화 &nbsp; <span class="pill data">데이터</span> 그 밖의 데이터셋·API</p>
+</div>
+<div class="card"><h3>그래서 무엇을 바꾸나</h3>
+<div class="flow"><span>① 데이터/자료 탭 분리</span><em>→</em><span>② 결합키 배지(공간·시간 단위)</span><em>→</em><span>③ 질문 → 결합 레시피</span><em>→</em><span>④ 같은 기능을 MCP로 공개</span><em>→</em><span>⑤ 레시피 공유·수요 집계</span></div>
+</div>
+</section>
+
+<section id="s2">
+<div class="card"><h2>질문 → 결합 레시피</h2>
+<p class="muted">질문에서 주제·지역을 읽고, 역할(사건·노출·취약·대비자원·생활)별로 데이터를 고른 뒤 가장 세밀하게 맞출 수 있는 공통 결합 단위를 정합니다. 단위·지역·연도·요금이 어긋나면 경고합니다.</p>
+<div class="row"><input type="text" id="q" value="충남에서 주택화재 위험이 큰 시군은?"><button class="go" id="goq">레시피 만들기</button></div>
+<div class="row" style="margin-top:8px" id="presets"></div>
+</div>
+<div id="out"></div>
+</section>
+
+<section id="s3">
+<div class="card"><h2>데이터 모드 검색 — 같은 표본, 두 방식</h2>
+<p class="muted">왼쪽은 지금처럼 낱말 파일·영화까지 섞는 방식, 오른쪽은 「데이터 모드」입니다. 오른쪽에는 결합키 배지가 붙습니다.</p>
+<div class="row"><input type="text" id="sq" value="화재"><button class="go" id="gos">검색</button></div>
+</div>
+<div class="cols"><div class="card"><h3>섞어 보기(현재 방식)</h3><div id="sa"></div></div><div class="card"><h3>데이터 모드(제안)</h3><div id="sd"></div></div></div>
+</section>
+
+<section id="s4">
+<div class="card"><h2>MCP 연결 — AI 에이전트가 원-윈도우를 도구로</h2>
+<p class="muted">같은 엔진을 MCP 서버(stdio)로 묶었습니다. Claude Desktop 등 MCP 클라이언트 설정에 아래를 넣으면 대화 중에 원-윈도우 카탈로그를 검색하고 레시피를 받습니다. 인증키·개인정보는 다루지 않습니다.</p>
+<pre>{
+  "mcpServers": {
+    "one-recipe": { "command": "python", "args": ["-m", "onerecipe.server"] }
+  }
+}</pre>
+<table><thead><tr><th>도구</th><th>하는 일</th></tr></thead><tbody>
+<tr><td>search_datasets</td><td>데이터 모드 검색 + 결합키·지역·접근 배지</td></tr>
+<tr><td>get_dataset</td><td>한 건의 메타데이터와 결합키 태그</td></tr>
+<tr><td>suggest_recipe</td><td>질문 → 역할별 데이터 → 공통 결합 단위 → 경고 → 처리 순서</td></tr>
+<tr><td>check_access</td><td>무료/유료, 파일/API, 인증키 신청 필요 여부</td></tr></tbody></table>
+<h3>실제 호출 기록 (시험 스크립트, 2026-11-28)</h3>
+<pre id="mcplog">initialize → serverInfo: one-recipe
+tools/list → check_access, get_dataset, search_datasets, suggest_recipe
+tools/call search_datasets {"query":"화재","mode":"data"}
+  → 소방청_화재발생 정보 · 소방청_축사 화재 및 전체 화재 발생 현황 · 소방청_화재정보서비스
+tools/call suggest_recipe {"question":"충남에서 주택화재 위험이 큰 시군은?"}
+  → 결합 단위: 시군구 / 4단계 레시피 + 경고 2건</pre>
+<p class="muted">시제품은 화면에서 확인한 표본 카탈로그로 돕니다. 원-윈도우가 공식 검색 API(또는 MCP)를 열면 카탈로그 읽는 함수 하나만 바꾸면 39만여 건 전체로 확장됩니다.</p>
+</div>
+</section>
+</main>
+<footer>출처: 원-윈도우(data1window.kr) 키워드 검색 화면·데이터 현황 화면(2026-11-28 확인). 카탈로그 표본의 제목·플랫폼·요금·설명 앞부분은 원-윈도우 화면 표기 그대로이며, 설명이 확인되지 않은 5건은 제목만 씁니다. 이 페이지는 공모전 시제품이며 원-윈도우 공식 서비스가 아닙니다.</footer>
+<script src="engine.js"></script>
+<script>
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on');});
+const NOISE=["공공누리","KMDB"];
+Promise.all([fetch('catalog.json').then(r=>r.json()),fetch('audit.json').then(r=>r.json())]).then(([cat,audit])=>{
+ const items=cat.items;
+ // ① 실측
+ const qs=[...new Set(audit.map(r=>r.query))];
+ let r1=0,noise=0,tot=0,kmdb=0,svc=0;
+ const tb=$('#audit tbody');
+ for(const q of qs){const rows=audit.filter(r=>r.query===q);const ds=rows.filter(r=>r.section==='dataset'),sv=rows.filter(r=>r.section==='dataservice');
+  const first=ds.find(r=>r.rank==='1');const word=first.platform==='공공누리'&&first.title===q;if(word)r1++;
+  const n=rows.filter(r=>NOISE.includes(r.platform)).length;noise+=n;tot+=rows.length;kmdb+=sv.filter(r=>r.platform==='KMDB').length;svc+=sv.length;
+  tb.insertAdjacentHTML('beforeend',`<tr><td><b>${esc(q)}</b></td><td><span class="pill ${NOISE.includes(first.platform)?'noise':'data'}">${esc(first.platform)}</span> ${esc(first.title)}${word?' <span class="muted">(낱말 파일)</span>':''}</td><td>${n} / ${rows.length}</td><td><div class="bar"><i class="n" style="width:${n*10}%"></i><i class="d" style="width:${100-n*10}%"></i></div></td><td>${sv.map(r=>`<span class="pill ${NOISE.includes(r.platform)?'noise':''}">${esc(r.title.slice(0,14))}</span>`).join('')}</td></tr>`);}
+ $('#kpis').innerHTML=`<div class="kpi"><b>${r1} / ${qs.length}</b><span>데이터셋 1위가 검색어와 같은 낱말의 한국어 학습 파일</span></div><div class="kpi"><b>${noise} / ${tot}</b><span>첫 화면 100칸 중 데이터가 아닌 자료(낱말 파일·영화)</span></div><div class="kpi"><b>${kmdb} / ${svc}</b><span>「데이터 서비스」 칸에 뜬 KMDB 영화</span></div><div class="kpi"><b>393,124</b><span>원-윈도우 전체 데이터 수(데이터 현황 화면) — 공공누리 171,090 · KMDB 53,228</span></div>`;
+ // ② 레시피
+ const P=["충남에서 주택화재 위험이 큰 시군은?","우리 동네 겨울철 주택화재 취약가구가 많은 곳은?","폭염 때 쉼터가 부족한 동네","서울 자취방 전월세와 상권","미세먼지 쉼터가 필요한 곳"];
+ $('#presets').innerHTML=P.map(p=>`<button class="chip">${esc(p)}</button>`).join('');
+ document.querySelectorAll('#presets .chip').forEach(b=>b.onclick=()=>{$('#q').value=b.textContent;run();});
+ function run(){const R=OneRecipe.recipe($('#q').value,items);
+  if(!R.steps.length){$('#out').innerHTML=`<div class="card">${R.warnings.map(w=>`<div class="warn">${esc(w)}</div>`).join('')}</div>`;return;}
+  $('#out').innerHTML=`<div class="card"><div class="row"><span class="muted">주제</span> ${R.topics.map(t=>`<span class="pill">${esc(t)}</span>`).join('')} <span class="muted">지역</span> <span class="pill">${esc(R.region)}</span> <span class="muted">공통 결합 단위</span> <span class="unit">${esc(R.join_unit)}</span></div>
+  <h3>처리 순서</h3><table><thead><tr><th>#</th><th>역할</th><th>데이터(플랫폼)</th><th>가장 세밀한 단위</th><th>접근</th><th>할 일</th></tr></thead><tbody>${R.steps.map(s=>`<tr><td>${s.no}</td><td><b>${esc(s.role)}</b><div class="muted">${esc(s.role_help)}</div></td><td>${esc(s.title)}<div class="muted">${esc(s.platform)} · ${esc(s.region)}${s.alternatives.length?' · 대체: '+esc(s.alternatives.join(', ')):''}</div></td><td>${esc(s.space)}${s.time.length?'<div class="muted">시간: '+esc(s.time.join('·'))+'</div>':''}</td><td>${s.access.map(a=>`<span class="pill ${a==='유료'?'pay':''}">${esc(a)}</span>`).join('')}</td><td>${esc(s.action)}</td></tr>`).join('')}</tbody></table>
+  <h3>경고 ${R.warnings.length}건</h3>${R.warnings.map(w=>`<div class="warn">${esc(w)}</div>`).join('')||'<p class="muted">없음</p>'}
+  <p><b>마무리</b> — ${esc(R.final)}</p></div>`;}
+ $('#goq').onclick=run;$('#q').onkeydown=e=>{if(e.key==='Enter')run();};run();
+ // ③ 검색
+ function card(x){const t=x.tag;return `<div style="padding:8px 0;border-bottom:1px solid var(--line)"><span class="pill ${t.kind==='데이터'?'data':'noise'}">${esc(t.kind)}</span><span class="pill">${esc(x.platform)}</span> <b>${esc(x.title)}</b><div class="muted">${t.kind==='데이터'?`공간 ${esc(t.finest_space)} · 시간 ${esc(t.time.map(z=>z.name).join('·')||'미상')} · ${esc(t.region)} · ${t.access.map(esc).join(' · ')}${t.stale?' · ⚠ '+t.newest_year+'년 기준':''}`:esc((x.desc||'').slice(0,60))}</div></div>`;}
+ function srch(){const q=$('#sq').value;$('#sa').innerHTML=OneRecipe.search(q,'all',items).map(card).join('')||'<p class="muted">없음</p>';$('#sd').innerHTML=OneRecipe.search(q,'data',items).map(card).join('')||'<p class="muted">없음</p>';}
+ $('#gos').onclick=srch;$('#sq').onkeydown=e=>{if(e.key==='Enter')srch();};srch();
+});
+</script>
+</body>
+</html>

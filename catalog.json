@@ -1,0 +1,502 @@
+{
+ "source": "원-윈도우(data1window.kr) 키워드 검색 화면에서 2026-11-28 직접 확인한 카탈로그 항목 일부(제목·플랫폼·요금·설명 앞부분). 시제품 시연용 표본이며 전체 카탈로그가 아님.",
+ "items": [
+  {
+   "id": "100404911",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "소방청_화재발생 정보",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "전국 화재 발생 데이터로 시도별 화재발생일, 화재발생 주소, 화재원인, 인명피해, 재산피해. 화재발생년월일, 시도, 시군구, 화재유형, 발화요인대분류·소분류, 장소대분류·중분류·소분류로 구성",
+   "desc_checked": true
+  },
+  {
+   "id": "100484801",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "소방청_화재정보서비스",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "소방청 국가화재정보 통계 서비스. 조회 날짜를 이용하여 발생일자, 화재발생현황, 피해현황 통계를 조회할 수 있는 API서비스",
+   "desc_checked": true
+  },
+  {
+   "id": "100452034",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "소방청_축사 화재 및 전체 화재 발생 현황",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "2013년~2022년 축사화재 건수. 연도별·지역별로 발생한 축사 화재 건수, 전체 화재 발생 건수, 인명 피해, 재산 피해 규모",
+   "desc_checked": true
+  },
+  {
+   "id": "100401762",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "소방청_주택용 소방시설 설치율 정보",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "2018년 12월 31일 기준으로 전국 시·도별 주택용 소방시설(소화기·감지기 등) 설치율을 설문조사 방식으로 집계",
+   "desc_checked": true
+  },
+  {
+   "id": "x-cn-hfs",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "충청남도_주택용 소방시설 보급 현황",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "충청남도 내 각 소방관서별 주택용 소방시설 보급 현황을 기록한 행정·안전 통계",
+   "desc_checked": true
+  },
+  {
+   "id": "100453327",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "보건복지부_독거노인 수",
+   "role": [
+    "취약"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "돌봄"
+   ],
+   "desc": "",
+   "desc_checked": false
+  },
+  {
+   "id": "x-cn-aged",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "충청남도_고령인구비율",
+   "role": [
+    "취약"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "돌봄"
+   ],
+   "desc": "주민등록인구 기준 고령인구 현황을 월별로 정리, 2022년 11월부터 2026년 8월까지 전국과 충청남도의 65세 이상 인구, 전체 인구, 고령인구비율",
+   "desc_checked": true
+  },
+  {
+   "id": "x-ic-aged",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "인천광역시_군구별 고령인구비율 정보",
+   "role": [
+    "취약"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "돌봄"
+   ],
+   "desc": "인천시 내 10개 군·구의 전체 인구 대비 만 65세 이상 고령인구 비율을 제공하는 통계 서비스(API)",
+   "desc_checked": true
+  },
+  {
+   "id": "x-sme-bld",
+   "sec": "dataset",
+   "platform": "중소기업",
+   "price": "유료",
+   "title": "건축물대장 표제부",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "주거"
+   ],
+   "desc": "건물 1동을 단위로 토지의 지번, 구조, 용도, 면적 등 건물 표시 정보",
+   "desc_checked": true
+  },
+  {
+   "id": "x-molit-bld",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "국토교통부_건축HUB_건축물대장정보 서비스",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "주거"
+   ],
+   "desc": "건축물대장의 기본개요, 총괄표제부, 표제부, 층별개요, 부속지번, 전유공용면적, 주택가격 등 속성정보 제공(API)",
+   "desc_checked": true
+  },
+  {
+   "id": "x-seoul-bld",
+   "sec": "dataset",
+   "platform": "서울 열린데이터 광장",
+   "price": "무료",
+   "title": "서울시 건축물대장 표제부",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "화재",
+    "폭염",
+    "주거"
+   ],
+   "desc": "서울특별시 건축물대장 표제부. 건축물의 동을 기준으로 하며 대지 및 건축물의 현황정보",
+   "desc_checked": true
+  },
+  {
+   "id": "41205886",
+   "sec": "dataset",
+   "platform": "소방안전",
+   "price": "무료",
+   "title": "교통사고 구조출동 현황",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "교통"
+   ],
+   "desc": "교통사고 구조출동 현황 2022",
+   "desc_checked": true
+  },
+  {
+   "id": "41205895",
+   "sec": "dataset",
+   "platform": "소방안전",
+   "price": "무료",
+   "title": "교통사고 구급출동 현황",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "교통"
+   ],
+   "desc": "교통사고 구급출동 현황 2022",
+   "desc_checked": true
+  },
+  {
+   "id": "100435373",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "기상청_폭염일수",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "폭염"
+   ],
+   "desc": "기상관측 지점 및 지역별 일 최고기온이 33℃ 이상인 날의 수. 지역/지점 단위(전국 및 광역)",
+   "desc_checked": true
+  },
+  {
+   "id": "100421195",
+   "sec": "dataset",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "기상청_영향예보(폭염)",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "폭염"
+   ],
+   "desc": "폭염 현상으로 예상되는 분야별 영향도를 고려하여 발표하는 예보. 보건(일반인) 분야 관심단계",
+   "desc_checked": true
+  },
+  {
+   "id": "100304349",
+   "sec": "dataset",
+   "platform": "산림",
+   "price": "유료",
+   "title": "폭염 취약건물 정보",
+   "role": [
+    "취약",
+    "노출"
+   ],
+   "topic": [
+    "폭염"
+   ],
+   "desc": "기상청 폭염정보와 지역별 통계를 건축물 정보와 결합한 건물 단위 폭염취약성 공간정보. 서울특별시 행정동(건물 단위), 월별(2021~2023년, 5~9월)",
+   "desc_checked": true
+  },
+  {
+   "id": "100490554",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "행정안전부_공유플랫폼_폭염저감시설",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "폭염"
+   ],
+   "desc": "재난안전데이터 공유플랫폼의 폭염저감시설 정보로 지역코드, 법정동코드, 행정동코드, 설치일시",
+   "desc_checked": true
+  },
+  {
+   "id": "117566271",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "한국환경공단_에어코리아 미세먼지 쉼터 정보",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "미세먼지",
+    "폭염"
+   ],
+   "desc": "전국 주요 도심·공원·학교 등 미세먼지 쉼터 정보",
+   "desc_checked": true
+  },
+  {
+   "id": "x-bs-shelter",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "부산광역시_미세먼지쉼터 현황",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "미세먼지"
+   ],
+   "desc": "쉼터명, 구군명, 시설유형, 도로명주소, 위도, 경도, 수용규모, 운영시간",
+   "desc_checked": true
+  },
+  {
+   "id": "1701534",
+   "sec": "dataset",
+   "platform": "환경",
+   "price": "무료",
+   "title": "미세먼지 예측정보",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "미세먼지"
+   ],
+   "desc": "기상조건(평균기온, 최저기온, 최고기온, 일교차, 풍속, 강수량 등)에 따른 미세먼지 1시간 예측 데이터",
+   "desc_checked": true
+  },
+  {
+   "id": "x-gh-pm",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "광주광역시 광산구_미세먼지 데이터",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "미세먼지"
+   ],
+   "desc": "관내 160곳 고정밀 센서의 5분 평균 미세먼지(PM1, PM2.5, PM10) 및 지점명, 온도, 습도, 위도, 경도",
+   "desc_checked": true
+  },
+  {
+   "id": "x-molit-apt",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "국토교통부_아파트 전월세 실거래가 자료",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "주거"
+   ],
+   "desc": "법정동 코드 중 앞5자리(예: 11110), 계약년월 6자리(예: 201801)로 해당 지역, 해당 기간의 아파트 전월세 실거래가 상세자료 조회(API)",
+   "desc_checked": true
+  },
+  {
+   "id": "x-molit-row",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "국토교통부_연립다세대 전월세 실거래가 자료",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "주거"
+   ],
+   "desc": "법정동 코드 중 앞5자리, 계약년월 6자리로 연립다세대 전월세 실거래가 조회(API)",
+   "desc_checked": true
+  },
+  {
+   "id": "x-seoul-rent",
+   "sec": "dataset",
+   "platform": "서울 열린데이터 광장",
+   "price": "무료",
+   "title": "서울시 부동산 전월세가 정보",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "주거"
+   ],
+   "desc": "자치구, 법정동, 건물명, 전월세구분, 보증금, 임대료, 계약년도",
+   "desc_checked": true
+  },
+  {
+   "id": "117665076",
+   "sec": "dataset",
+   "platform": "서울 열린데이터 광장",
+   "price": "무료",
+   "title": "서울시 상권분석서비스(상권변화지표-상권)",
+   "role": [
+    "생활"
+   ],
+   "topic": [
+    "주거",
+    "상권"
+   ],
+   "desc": "",
+   "desc_checked": false
+  },
+  {
+   "id": "x-js-flow",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "제주특별자치도_읍면동 단위 내국인 유동인구",
+   "role": [
+    "생활"
+   ],
+   "topic": [
+    "상권",
+    "관광"
+   ],
+   "desc": "",
+   "desc_checked": false
+  },
+  {
+   "id": "100480323",
+   "sec": "dataservice",
+   "platform": "공공데이터포털",
+   "price": "무료",
+   "title": "국립중앙의료원_전국 응급의료기관 정보 조회 서비스",
+   "role": [
+    "대비자원"
+   ],
+   "topic": [
+    "응급"
+   ],
+   "desc": "진료일, 진료과목, 응급의료기관분류, 대표전화, 응급실 전화, 병원 경도, 병원 위도, 실시간 응급실 가용병상정보(API)",
+   "desc_checked": true
+  },
+  {
+   "id": "26680560",
+   "sec": "dataset",
+   "platform": "감염병",
+   "price": "무료",
+   "title": "응급실 포화 지수",
+   "role": [
+    "노출"
+   ],
+   "topic": [
+    "응급"
+   ],
+   "desc": "",
+   "desc_checked": false
+  },
+  {
+   "id": "1246905",
+   "sec": "dataset",
+   "platform": "소방안전",
+   "price": "무료",
+   "title": "침수사고흔적지도",
+   "role": [
+    "사건"
+   ],
+   "topic": [
+    "침수"
+   ],
+   "desc": "",
+   "desc_checked": false
+  },
+  {
+   "id": "117674350",
+   "sec": "dataset",
+   "platform": "공공누리",
+   "price": "무료",
+   "title": "화재",
+   "role": [
+    "자료"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "'화재' — 한국문화정보원이 제공하는 mp3 자료입니다. 관련 키워드: 세종학당재단, 한국어, 음성, 오디오, 화재.",
+   "desc_checked": true
+  },
+  {
+   "id": "117667685",
+   "sec": "dataset",
+   "platform": "공공누리",
+   "price": "무료",
+   "title": "폭염",
+   "role": [
+    "자료"
+   ],
+   "topic": [
+    "폭염"
+   ],
+   "desc": "'폭염' — 한국문화정보원이 제공하는 jpg 자료입니다. 관련 키워드: 세종학당재단, 한국어, 그림, 이미지, 폭염.",
+   "desc_checked": true
+  },
+  {
+   "id": "117765044",
+   "sec": "dataservice",
+   "platform": "KMDB",
+   "price": "무료",
+   "title": "화재안전점검",
+   "role": [
+    "자료"
+   ],
+   "topic": [
+    "화재"
+   ],
+   "desc": "1976 | 7분 | 우리 일상 생활에 한시라도 없어서는 안될 불도 사용 방법을 알지 못하고 부주의하게 사용할 경우…",
+   "desc_checked": true
+  }
+ ],
+ "note": "desc_checked=false 항목은 화면에서 제목·플랫폼만 확인(설명 미확인) — 결합키는 제목에서만 추정"
+}
